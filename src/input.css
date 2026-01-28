@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Russo+One&display=swap');
+
+@import 'tailwindcss';
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-primary: #f53838;
+  --color-secondary: rgba(245, 56, 56, 0.35);
+  --color-primary-text: #4f5665;
+  --color-heading-text: #00132a;
+  --font-primary: font-family: 'Orbitron', sans-serif;
+}
+@layer {
+  .section-container {
+    @apply max-w-6xl container mx-auto px-5 py-20;
+  }
+}
